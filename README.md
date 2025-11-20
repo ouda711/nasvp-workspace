@@ -205,7 +205,6 @@ The following integrations are stubbed for development and need to be implemente
 - Dashboard components
 
 🚧 In Progress:
-- Government API integrations
 - IoT sensor integration
 - Mobile app development
 
