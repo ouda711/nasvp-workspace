@@ -215,4 +215,4 @@ This project is part of the NASVP initiative for enhancing safety in short-term 
 
 ## 🤝 Contributing
 
-This is a private project. For contributions, please contact the project maintainers.
+This is a public project. Feel free!!.
